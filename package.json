@@ -1,0 +1,9 @@
+{
+  "name": "solana-watchtower",
+  "version": "0.1.0",
+  "description": "Post-deployment monitoring for Solana programs — observability + predictive anomaly detection, with an opt-in auto-pause dispatcher on the roadmap.",
+  "main": "watchtower.js",
+  "scripts": { "start": "node watchtower.js" },
+  "license": "Apache-2.0",
+  "dependencies": { "@solana/web3.js": "^1.98.0" }
+}
